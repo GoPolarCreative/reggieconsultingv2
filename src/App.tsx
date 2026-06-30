@@ -474,6 +474,24 @@ export default function App() {
                 Get Started
               </a>
             </div>
+             {/* Card 3 */}
+            <div className="package-card fade-up" style={{ transitionDelay: '0.2s' }}>
+              <div className="package-name">High Intensity &amp; Therapeutic Package</div>
+              <div className="package-was">$3,500</div>
+              <div className="package-price">$2,300</div>
+              <div className="package-save-tag">LIMITED TIME — SAVE $1,200</div>
+              <p className="package-subtitle">For complex and high-intensity providers</p>
+              <ul className="package-features">
+                <li>New SIL Requirements</li>
+                <li>SIL Compliance Systems</li>
+                <li>Audit Preparation</li>
+                <li>Participant Safe Guarding</li>
+                <li>Ready To Implement Resources</li>
+                </ul>
+              <a href="#contact" className="btn-package-secondary" onClick={e => { e.preventDefault(); handleNavLink('contact'); }}>
+                Get Started
+              </a>
+            </div>
           </div>
 
           {/* Add-on box */}
