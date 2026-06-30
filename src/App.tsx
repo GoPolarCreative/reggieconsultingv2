@@ -476,10 +476,10 @@ export default function App() {
             </div>
              {/* Card 3 */}
             <div className="package-card fade-up" style={{ transitionDelay: '0.2s' }}>
-              <div className="package-name">High Intensity &amp; Therapeutic Package</div>
-              <div className="package-was">$3,500</div>
-              <div className="package-price">$2,300</div>
-              <div className="package-save-tag">LIMITED TIME — SAVE $1,200</div>
+              <div className="package-name">SIL Package</div>
+              <div className="package-was"></div>
+              <div className="package-price">$3,500</div>
+              <div className="package-save-tag"></div>
               <p className="package-subtitle">For complex and high-intensity providers</p>
               <ul className="package-features">
                 <li>New SIL Requirements</li>
