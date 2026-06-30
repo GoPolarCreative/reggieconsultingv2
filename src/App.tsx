@@ -477,9 +477,9 @@ export default function App() {
              {/* Card 3 */}
             <div className="package-card fade-up" style={{ transitionDelay: '0.2s' }}>
               <div className="package-name">SIL Package</div>
-              <div className="package-was"></div>
+              <div className="package-was">$5,000</div>
               <div className="package-price">$3,500</div>
-              <div className="package-save-tag"></div>
+              <div className="package-save-tag">LIMITED TIME - SAVE $1,500</div>
               <p className="package-subtitle">For complex and high-intensity providers</p>
               <ul className="package-features">
                 <li>New SIL Requirements</li>
