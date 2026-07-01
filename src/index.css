@@ -603,7 +603,7 @@ body {
 .packages .section-header h2 { color: var(--white); }
 .packages-grid {
   display: grid;
-  grid-template-columns: 3fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   gap: 32px;
   max-width: 1200px;
   margin: 0 auto;
