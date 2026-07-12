@@ -557,7 +557,7 @@ export default function App() {
         <div className="section-inner">
           <div className="section-header fade-up">
             <span className="eyebrow">Our Process</span>
-            <h2>Your 5-Step Path to Becoming an NDIS Registered Provider</h2>
+            <h2>Your 4-Step Path to Becoming an NDIS Registered Provider</h2>
             <p>From setup to registration — we make the process simple, fast and stress-free.</p>
           </div>
           <div className="process-steps">
