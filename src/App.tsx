@@ -195,33 +195,27 @@ const services = [
 const processSteps = [
   {
     n: 1,
-    title: 'Prepare & Setup',
-    desc: 'We help you set up your business structure and prepare all essential policies and procedures aligned to NDIS Practice Standards.',
+    title: 'Paperwork for Policies & Procedures',
+    desc: 'We take care of the paperwork for your NDIS policies and procedures so you can stay focused on your participants',
     bullets: ['Business Structure & ABN Guidance', 'NDIS Policies & Procedures', 'Operational Systems in Place', 'Core Modules Included'],
   },
   {
     n: 2,
-    title: 'Create Your Provider Account',
-    desc: 'We assist you to create your NDIS Provider Portal account and complete your organisation profile correctly.',
+    title: 'Portal Access Made Easy',
+    desc: 'We show you how to access and navigate the NDIS Provider Portal with confidence',
     bullets: ['Provider Portal Setup', 'Organisation Details', 'Service & Contact Information', 'Accurate & Compliant Profile'],
   },
   {
     n: 3,
-    title: 'Complete Your Registration Application',
-    desc: 'We complete and submit your registration application on the NDIS Quality and Safeguards Commission portal.',
+    title: 'Submit Documents with Confidence',
+    desc: 'We guide you to find and submit the key personnel documents, organisational policies, and other required documents, the right way, every time',
     bullets: ['Application Form (A1)', 'Supporting Documents', 'Declarations & Disclosures', 'Submit with Confidence'],
   },
   {
     n: 4,
-    title: 'NDIS Quality & Safeguards Assessment',
-    desc: 'We prepare you for the assessment and audit process to ensure you meet NDIS requirements.',
+    title: 'We Guide You On Your Application',
+    desc: 'We will tell you exactly what documents you need to complete your application and how to submit them correctly.',
     bullets: ['Audit-Ready Documentation', 'NDIS Practice Standards Aligned', 'Mock Audit Support', 'Be Fully Prepared'],
-  },
-  {
-    n: 5,
-    title: 'Get Approved & Go Live',
-    desc: "Once approved, you'll become an NDIS Registered Provider and be ready to deliver supports and grow your business.",
-    bullets: ['Receive Registration', 'Add Services & Supports', 'Start Servicing Participants', 'Ongoing Support Available'],
   },
 ];
 
